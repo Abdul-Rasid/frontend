@@ -17,6 +17,7 @@ import Display from './pages/Dispaly'
 import FetchData from './pages/FetchData'
 import PostDetails from './pages/PostDetails'
 import ReduxCounter from './pages/ReduxCounter'
+import EmailVerfication from './pages/EmailVerification'
 
 const MyRoutes = () => {
     return (
@@ -32,20 +33,22 @@ const MyRoutes = () => {
                     <Route path='second' element={<Second />} />
                     <Route path='test/:name' element={<Third />} />
 
-                    {/* Page Not Found */}
-                    <Route path='*' element={<NotFound />} />
                     <Route path='login' element={<Login />} />
                     <Route path='register' element={<Register />} />
+                        <Route path='verify/:token' element={<EmailVerfication />} />
 
                     <Route path='services' element={<Services />} />
                     <Route path='contact' element={<Contact />} />
                     <Route path='products' element={<Products />} />
+                    
 
                     <Route path='display' element={<Display />} />
                     <Route path='fetchdata' element={<FetchData/>}/>
                     <Route path='post/:id' element = {<PostDetails/>}/>
                     
                     <Route path='counter' element = {<ReduxCounter/>}/>
+                    {/* Page Not Found */}
+                    <Route path='*' element={<NotFound />} />
                 </Route>
 
             </Routes>
